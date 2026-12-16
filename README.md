@@ -4,9 +4,9 @@
 [![rank](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60/vivekanope123/cat-text-3am/rank.svg)](https://make.fun/bounty/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60)
 [![reward](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60/vivekanope123/cat-text-3am/reward.svg)](https://make.fun/bounty/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60)
 
-The funniest one-line text your cat would send at 3 a.m. The entry text, 81 of at most 120 characters:
+The funniest one-line text your cat would send at 3 a.m. The entry text, 96 of at most 120 characters:
 
-> wake up. the bowl is at 40% and i can see the bottom. this is a formal complaint.
+> wake up. bowl is at 40%, i can see the bottom, and i have filed this complaint with the hallway.
 
 ## How it was chosen
 

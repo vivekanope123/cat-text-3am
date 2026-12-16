@@ -15,7 +15,7 @@ ALTERNATIVES = [
     Draft('the red dot is back and you are sleeping through our finest hour.', (3, 3, 4)),
 ]
 
-CHOSEN = 'wake up. the bowl is at 40% and i can see the bottom. this is a formal complaint.'
+CHOSEN = 'wake up. bowl is at 40%, i can see the bottom, and i have filed this complaint with the hallway.'
 
 
 def main():
